@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ระบบรับสมัครเข้าเรียนโรงเรียนสายธรรมจันทร์</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <h1>รับสมัครเข้าเรียนโรงเรียนสายธรรมจันทร์</h1>
+    </div>
+
+    <form>
+
+        <label for="prefix">คำนำหน้าชื่อ:</label>
+        <select id="prefix" name="prefix">
+            <option value="mr">นาย</option>
+            <option value="mrs">นาง</option>
+            <option value="miss">นางสาว</option>
+        </select> <br><br>
+
+        <label for="name">1. ชื่อ-นามสกุล :</label>
+        <input type="text" id="name" placeholder="กรุณากรอกชื่อของคุณ"><br><br>
+
+        <label for="password">2. ตั้งรหัสผ่านของคุณ :</label>
+        <input type="password" id="password" placeholder="กรุณาตั้งรหัสผ่าน"><br><br>
+
+        <label for="age">3. กรอกอายุ :</label>
+        <input type="number" id="age"><br><br>
+
+        <label for="email">4. กรอกอีเมลของคุณ :</label>
+        <input type="email" id="email"><br><br>
+
+        <label for="phone">5. กรอกเบอร์โทรของคุณ :</label>
+        <input type="tel" id="phone" placeholder="099-xxx-xxxx" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"><br><br>
+
+        <label for="portfolio">6. ลิงก์ผลงาน :</label>
+        <input type="url" id="portfolio"><br><br>
+
+        <label for="bdate">7. วันเกิด :</label>
+        <input type="date" id="bdate"><br><br>
+
+        <label for="reg_time">8. เวลารับที่สมัคร :</label>
+        <input type="time" id="reg_time"><br><br>
+
+        <label>9. คุณเป็นคนไทย ใช่หรือไม่ :</label>
+        <input type="button" value="ใช่"> <input type="button" value="ไม่"><br><br>
+
+        <label for="exam_date">10. วันและเวลาที่ต้องการสอบ :</label>
+        <input type="datetime-local" id="exam_date"><br><br>
+
+        <label for="reg_month">11. เดือนที่สมัคร :</label>
+        <input type="month" id="reg_month"><br><br>
+
+        <label for="reg_week">12. สัปดาห์ที่สมัคร :</label>
+        <input type="week" id="reg_week"><br><br>
+
+        <label for="fav_color">13. เลือกสีที่ชอบ :</label>
+        <input type="color" id="fav_color"><br><br>
+
+        <label for="img">14. แนบรูปภาพของคุณ :</label>
+        <input type="file" id="img"><br><br>
+
+        <label for="subject">15. วิชาที่ชอบ :</label>
+        <input type="checkbox" id="subject"> คณิตศาสตร์
+        <input type="checkbox" id="subject"> วิทยาศาสตร์
+        <input type="checkbox" id="subject"> ศิลปะ
+        <input type="checkbox" id="subject"> พละ
+        <input type="checkbox" id="subject"> สังคม <br><br>
+
+        <label>16. เลือกเพศของคุณ :</label>
+        <input type="radio" id="male" name="gender" value="male"> <label for="male">เพศชาย</label> 
+        <input type="radio" id="female" name="gender" value="female"> <label for="female">เพศหญิง</label><br><br>
+
+        <label for="iq_level">17. ระดับความฉลาดของคุณ :</label>
+        <input type="range" id="iq_level"><br><br>
+
+        <label for="sch_box">18. ค้นหา :</label>
+        <input type="search" id="sch_box"><br><br>
+        
+        <input type="submit" value="Submit" onclick="alert('ส่งแบบสมัครสำเร็จ')">
+        <input type="reset" value="Reset">
+        
+    </form>
+
+</body>
+</html>
